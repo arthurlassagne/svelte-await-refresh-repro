@@ -17,7 +17,7 @@ npm run dev
 Open http://localhost:5173/1 and click **increment**:
 
 - `.current` and `double` update
-- `{#await}` keeps showing `0`
+- `{#await}` will get out of sync after a few clicks
 
 ## Automated
 
